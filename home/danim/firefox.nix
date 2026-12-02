@@ -40,9 +40,11 @@
             alias = "@g";
           };
         };
+        settings = {
+          "extensions.autoDisableScopes" = 0;
+        };
       };
       extensions = {
-        autoDisableScopes = 0;
         force = true;
         packages = with inputs.firefox-addons.packages.${pkgs.stdenv.hostPlatform.system}; [
           ublock-origin
