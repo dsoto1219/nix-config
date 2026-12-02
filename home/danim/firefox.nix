@@ -40,9 +40,6 @@
             alias = "@g";
           };
         };
-        settings = {
-          "extensions.autoDisableScopes" = 0;
-        };
       };
       extensions = {
         force = true;
@@ -57,6 +54,8 @@
       settings = {
         # Remove close button
         "browser.tabs.inTitlebar" = 0;
+        # Install extensions by default
+        "extensions.autoDisableScopes" = 0;
       };
     };
   };
